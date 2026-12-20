@@ -1,10 +1,6 @@
 ## Hi there 👋
 
-I'm **Utku Ünal** ([SUMA Berlin](https://www.sumaberlin.de)) — building local-first developer tools and open-source projects.
-
-### Support My Work
-
-If any of my projects save you time or make your workflow better, consider supporting their development and maintenance:
+If any of my projects save you time or make your workflow better, consider supporting their development and maintenance as much as you want... 
 
 <p>
   <a href="https://github.com/sponsors/unalut" aria-label="Sponsor @unalut on GitHub Sponsors">
